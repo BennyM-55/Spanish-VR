@@ -6879,7 +6879,7 @@ PrefabInstance:
     - target: {fileID: 7630683439406129268, guid: 828d2ce3c8fb74f498e8bb757fa113a6, type: 3}
       propertyPath: characterData
       value: 
-      objectReference: {fileID: 11400000, guid: ffecbafec15cd2343b889ab4ea758432, type: 2}
+      objectReference: {fileID: 11400000, guid: f7e38101f84848d4eaddebe91533d0c6, type: 2}
     - target: {fileID: 7957609120742801846, guid: 828d2ce3c8fb74f498e8bb757fa113a6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
