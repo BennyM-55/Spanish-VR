@@ -49,7 +49,11 @@ public class SettingsManager : MonoBehaviour {
         isFullscreen = PlayerPrefs.GetInt("Fullscreen", 1) == 1;
 
         AudioListener.volume = masterVolume;
-        Screen.fullScreen = isFullscreen;
+        if (Application.platform == RuntimePlatform.WebGLPlayer) {
+            isFullscreen = Screen.fullScreen;
+        } else {
+            Screen.fullScreen = isFullscreen;
+        }
 
         Debug.Log("Settings loaded");
     }

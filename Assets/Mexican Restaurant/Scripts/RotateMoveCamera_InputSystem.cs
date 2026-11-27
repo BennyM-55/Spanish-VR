@@ -32,6 +32,12 @@ public class RotateMoveCamera_InputSystem : MonoBehaviour
     {
         cam = GetComponent<Camera>();
 
+        if (inputActions == null) {
+            Debug.LogWarning("Camera Input Actions asset is missing.");
+            enabled = false;
+            return;
+        }
+
         // Obtiene las acciones del asset
         moveAction = inputActions.FindActionMap("Player").FindAction("Move");
         lookAction = inputActions.FindActionMap("Player").FindAction("Look");
@@ -43,8 +49,8 @@ public class RotateMoveCamera_InputSystem : MonoBehaviour
 
     void Start()
     {
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     void Update()

@@ -118,7 +118,7 @@ namespace Bozo.ModularCharacters
                 //LOADING OUTFITS 
                 try
                 {
-                    loadData.outfitDatas = loadData.outfitDatas.OrderByDescending(item => item.outfit.Contains("Head")).ToList();
+                    loadData.outfitDatas = loadData.outfitDatas.Where(item => !string.IsNullOrWhiteSpace(item.outfit)).OrderByDescending(item => item.outfit.Contains("Head")).ToList();
                 }
                 catch (Exception e)
                 {

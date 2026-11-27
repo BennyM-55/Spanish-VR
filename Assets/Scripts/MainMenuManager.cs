@@ -15,6 +15,9 @@ public class MainMenuManager : MonoBehaviour {
     }
 
     public void ShowMainMenu() {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        mainPanel.SetActive(true);
         mainPanel.SetActive(true);
         howToPlayPanel.SetActive(false);
         settingsPanel.SetActive(false);
@@ -56,7 +59,6 @@ public class MainMenuManager : MonoBehaviour {
 
     public void SelectUnit(int unit) {
         LessonManager.instance.SelectUnit(unit);
-        LessonManager.instance.SelectUnit(1);
     }
 
     public void SelectLesson(int lesson) {
