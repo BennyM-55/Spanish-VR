@@ -3,24 +3,24 @@
 ## Requirements
 
 * Unity Hub
-* The Unity Editor version configured for the **complete project**
-* The complete project directory
+* Unity 6000.3.24f1 (Unity 6.3 LTS)
+* Git
+* Git LFS
 
 ## Open the project
 
-1. Obtain or clone the complete SpanishCafe Unity repository.
-2. Open **Unity Hub** and choose **Add project from disk**.
-3. Select the folder containing `Assets`, `Packages`, and `ProjectSettings`.
-4. Open it using the Editor version specified by that project.
-5. Wait for asset import and package resolution.
-6. Open the `Cafe` scene, supplied in the reviewed files as `Scenes/Cafe.unity`.
-7. Press **Play**.
-8. Navigate the café and select a character to begin a Spanish conversation.
+1. Install Git and Git LFS, then run: git lfs install
+2. Clone the repository (do NOT use "Download ZIP"):
+git clone https://github.com/BennyM-55/Spanish-VR.git
+3. In Unity Hub, install Unity 6000.3.24f1 (Unity 6.3 LTS).
+4. Unity Hub > Add > Add project from disk > select the Spanish-VR folder.
+5. Open Assets/Scenes/Cafe.unity and press Play.
 
 ## Notes
 
-* Unity may require package imports or downloads based on the complete project's configuration.
-* The exact project-relative location of `Cafe.unity` may vary depending on how the complete repository organizes `Assets`.
+* The MainMenu scene is the starting point of the game.
+* The Cafe scene contains the main gameplay environment.
+* Unity may require additional package downloads when opening the project for the first time.
 
 ## Troubleshooting
 
