@@ -1,6 +1,8 @@
 # SpanishCafe
 
-SpanishCafe is an interactive 3D Spanish-practice simulation built with Unity. Players explore a virtual café/restaurant, select characters, and practice Spanish through guided dialogue and response choices.
+SpanishCafe is an interactive 3D Spanish-practice simulation built with Unity to provide students with a place to practice Spanish skills in a simulated real world environment.
+
+Players explore a virtual café/restaurant, select characters, and practice Spanish through guided dialogue and response choices.
 
 ## Project status
 
@@ -8,20 +10,44 @@ The current gameplay features are **implemented and working**, as confirmed by t
 
 ## Current features
 
-* 3D café/restaurant environment
+* Interactive 3D café/restaurant environment
 * Player movement and camera controls
 * Character selection to start conversations
 * Guided dialogue with selectable responses
 * Background café audio
+* Main menu and pause menu
+* New Game and Continue Game
+* Save and Load game
+* Unit selection
+* Guided Spanish conversations
+* Hints, subtitles, and English translations
+* In-game instructions and settings
 
 ## Getting started
 
-1. Open the **complete Unity project** using Unity Hub and its configured Unity Editor version.
-2. Let Unity import project assets and packages.
-3. Open the café scene (`Cafe`, supplied as `Scenes/Cafe.unity`).
-4. Press **Play** to explore and interact with characters.
+1. Install Git and Git LFS, then run:
+
+   `git lfs install`
+
+2. Clone the repository:
+
+   `git clone https://github.com/BennyM-55/Spanish-VR.git`
+
+   Do not use "Download ZIP" because the project uses Git LFS for large assets.
+
+3. Install Unity 6000.3.24f1 (Unity 6.3 LTS) through Unity Hub.
+
+4. Add the Spanish-VR project folder to Unity Hub.
+
+5. Allow Unity to finish importing all assets and packages.
+
+6. Open the MainMenu scene and press Play.
 
 The two reviewed archives contain scene files and restaurant assets, **not** a complete standalone Unity project. See the [Installation Guide](Documentation/Installation_Guide.md) for details.
+
+## Platforms
+
+The project provides a desktop experience using keyboard and mouse controls. A WebGL build is also available for browser-based access without downloading the Unity project.
 
 ## Documentation
 
@@ -37,9 +63,12 @@ The two reviewed archives contain scene files and restaurant assets, **not** a c
 
 ## Technologies
 
-* Unity and C#
-* Cinemachine camera components referenced in the supplied café scene
-* 3D restaurant environment assets
+* Unity 6.3 LTS
+* C#
+* Unity Input System
+* JSON-based dialogue content
+* Git and Git LFS
+* WebGL
 
 
 
