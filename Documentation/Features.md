@@ -22,5 +22,11 @@ The current conversation experience presents Spanish dialogue and selectable res
 
 Café music and background chatter support the setting. Corresponding audio objects are visible in the scene; the developer confirms implemented features are working.
 
-## 
+### Main menu
+
+The main menu provides access to game options, unit selection, gameplay instructions, and settings.
+
+### Save and load system
+
+Players can save and load their progress using save slots. Player progress is stored in JSON files.
 
