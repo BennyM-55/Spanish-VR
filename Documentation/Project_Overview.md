@@ -17,7 +17,6 @@ Spanish learners who want structured, scenario-based practice in a simulated env
 
 ## Current scope
 
-The developer confirms that navigation, character interaction, guided dialogue, response selection, and the café experience are implemented and working. The supplied `Cafe.unity` scene references movement, conversation, camera, and audio components.
+Navigation, character interaction, guided dialogue, response selection, and the café experience are implemented and working. The Cafe.unity scene contains movement, conversation, camera, and audio components. The project also includes a main menu, unit selection, and save/load functionality.
 
-## 
 
