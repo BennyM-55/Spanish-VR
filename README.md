@@ -6,7 +6,9 @@ Players explore a virtual café/restaurant, select characters, and practice Span
 
 ## Project status
 
-The current gameplay features are **implemented and working**, as confirmed by the project developer. The supplied Unity scene and restaurant assets were reviewed for documentation; this review is not a separate runtime test. Microphone input, AI-generated conversations, and pronunciation feedback are **future features**.
+The current gameplay features are **implemented and working**, as confirmed by the project developer. The supplied Unity scene and restaurant assets were reviewed for documentation; this review is not a separate runtime test. Microphone input, AI-generated conversations, and pronunciation feedback are **future features**. We have also provided a web based version to try the program for an easier way for those who want to access it.
+
+Here is the link to the web based version: https://play.unity.com/en/games/f567f69e-6d5a-44fb-8fd1-7018e8c5f7fe/vrwebbuild11-22-26-2
 
 ## Current features
 
