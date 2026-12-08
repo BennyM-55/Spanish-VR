@@ -14,6 +14,7 @@ namespace SpanishCafe
         public Animator playerAnimator;
         public float interactionDistance = 2f;
         public string sittingParameter = "IsSitting";
+        [TextArea] public string sitPrompt = "Presiona F para sentarte";
 
         private MonoBehaviour movementScript;
         private CharacterController characterController;
@@ -22,9 +23,12 @@ namespace SpanishCafe
         private bool sitting;
         private Vector3 previousPosition;
         private Quaternion previousRotation;
+        private CafeDialogueUI ui;
 
         void Start()
         {
+            ui = CafeDialogueUI.Instance;
+
             if (player == null)
             {
                 foreach (var component in FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None))
@@ -55,10 +59,31 @@ namespace SpanishCafe
             }
         }
 
+        void OnDestroy()
+        {
+            if (ui == null) ui = CafeDialogueUI.Instance;
+            if (ui != null) ui.ShowPrompt(this, null);
+        }
+
         void Update()
         {
-            if (player == null || seatPoint == null || !SitKeyPressed()) return;
-            if (CafeDialogueUI.Instance.IsOpen) return;
+            if (player == null || seatPoint == null)
+            {
+                HidePrompt();
+                return;
+            }
+
+            if (ui == null) ui = CafeDialogueUI.Instance;
+            bool dialogueOpen = ui != null && ui.IsOpen;
+
+            Vector3 delta = player.position - seatPoint.position;
+            delta.y = 0;
+            bool near = delta.magnitude <= interactionDistance;
+
+            if (!sitting && !dialogueOpen && near) ShowSitPrompt();
+            else HidePrompt();
+
+            if (!SitKeyPressed() || dialogueOpen) return;
 
             if (sitting)
             {
@@ -66,9 +91,19 @@ namespace SpanishCafe
                 return;
             }
 
-            Vector3 delta = player.position - seatPoint.position;
-            delta.y = 0;
-            if (delta.magnitude <= interactionDistance) Sit();
+            if (near) Sit();
+        }
+
+        void ShowSitPrompt()
+        {
+            if (ui == null) return;
+            ui.ShowPrompt(this, sitPrompt);
+        }
+
+        void HidePrompt()
+        {
+            if (ui == null) return;
+            ui.ShowPrompt(this, null);
         }
 
         void Sit()
@@ -84,6 +119,7 @@ namespace SpanishCafe
             player.SetPositionAndRotation(seatPoint.position, seatPoint.rotation);
             SetSittingAnimation(true);
             sitting = true;
+            HidePrompt();
         }
 
         void Stand()

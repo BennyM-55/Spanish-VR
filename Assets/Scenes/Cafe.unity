@@ -1378,7 +1378,7 @@ PrefabInstance:
     - target: {fileID: 7630683439406129268, guid: 828d2ce3c8fb74f498e8bb757fa113a6, type: 3}
       propertyPath: characterData
       value: 
-      objectReference: {fileID: 11400000, guid: 876fb9b1cc7664948b8cf0e619a46071, type: 2}
+      objectReference: {fileID: 11400000, guid: 19c4b2b0dc5f21a4f832f555ea573103, type: 2}
     - target: {fileID: 7957609120742801846, guid: 828d2ce3c8fb74f498e8bb757fa113a6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -1643,6 +1643,62 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b7ca25304880908429c0240980ed28cf, type: 3}
+--- !u!1 &173601068
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 173601070}
+  - component: {fileID: 173601071}
+  m_Layer: 0
+  m_Name: TutorialManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &173601070
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 173601068}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 28.89979, y: 0.80247, z: 15.3774}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &173601071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 173601068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91f32d58902f5f44a9539773f1968a78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpanishCafe.CafeTutorialPopups
+  player: {fileID: 0}
+  mouseLock: {fileID: 1111869622}
+  tutorial1Image: {fileID: 2704208188245951875, guid: 54054e56779e76e4495940b588f6adc7, type: 3}
+  tutorial2Image: {fileID: -3571453731875283761, guid: baf85d87f8207d74fa205a2615468ed2, type: 3}
+  tutorial1Text: Go to Lupita at the counter and press E to talk to her.
+  tutorial2Text: Now go to Mateo at the table. Press F to sit down in the chair,
+    then press E to talk to Mateo.
+  firstMoveDistance: 0.35
+  popupScale: 0.65
+  rememberAcrossRuns: 0
+  tutorial1Key: SpanishCafe_Tutorial1_Shown
+  tutorial2Key: SpanishCafe_Tutorial2_Shown
 --- !u!4 &175231791 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8378692884354425127, guid: 949c44d33eb265b4fa6c5afa52511c81, type: 3}
@@ -6942,6 +6998,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 259683822561996149, guid: 1bb08fe14d488b54bac30c95c69a6756, type: 3}
   m_PrefabInstance: {fileID: 980978067}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1111869621
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1111869623}
+  - component: {fileID: 1111869622}
+  m_Layer: 0
+  m_Name: MouseManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1111869622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1111869621}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde20c6e6de98984d98feb1a8d4604c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLock
+--- !u!4 &1111869623
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1111869621}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 28.89979, y: 0.80247, z: 15.3774}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1114929086 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8683723137783839236, guid: 1643430d8432a8142b96c5b750135e7b, type: 3}
@@ -8526,6 +8626,7 @@ MonoBehaviour:
   playerAnimator: {fileID: 1179096631}
   interactionDistance: 2
   sittingParameter: IsSitting
+  sitPrompt: Presiona F para sentarte
 --- !u!4 &1435578902 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6627134346831786176, guid: 97022953c06957c48a0e097412f80606, type: 3}
@@ -22949,3 +23050,5 @@ SceneRoots:
   - {fileID: 876945942}
   - {fileID: 1987221264}
   - {fileID: 8000000000000000218}
+  - {fileID: 1111869623}
+  - {fileID: 173601070}

@@ -38,6 +38,8 @@ namespace SpanishCafe
         }
 
         public event Action Closed;
+        public event Action<int> LessonCompleted;
+        public int ActiveLesson => IsOpen ? lessonHere : 0;
         public bool IsOpen => panel != null && panel.activeSelf;
 
         
@@ -297,6 +299,7 @@ namespace SpanishCafe
                 summaryBestBefore = CafeProgress.Best(level.ProgressKey);
                 summaryNewBest = CafeProgress.Record(level.ProgressKey, score.Total);
                 CafeFlow.Complete(level); // tells the main menu save this lesson is done
+                LessonCompleted?.Invoke(lessonHere);
             }
             int bestBefore = summaryBestBefore;
             bool newBest = summaryNewBest;

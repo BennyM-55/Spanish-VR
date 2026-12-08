@@ -102,7 +102,7 @@ namespace SpanishCafe
                 ui.ShowPrompt(this, $"Siéntate para hablar con {staffName}");
                 return;
             }
-            ui.ShowPrompt(this, near ? $"Presiona E o A para hablar con {staffName}" : null);
+            ui.ShowPrompt(this, near ? $"Presiona E para hablar con {staffName}" : null);
 
             if (near && CafeInput.TalkPressed) StartTalking();
         }
